@@ -15961,7 +15961,7 @@
       "p2": "96",
       "p3": "77",
       "method": "Sistema",
-      "status": "pending",
+      "status": "verified",
       "score": 58.38,
       "snapshot": {
         "total_draws": 2044,
@@ -15976,7 +15976,23 @@
           "05",
           "26"
         ]
-      }
+      },
+      "result": "miss",
+      "payout": 0.0,
+      "real_p1": "25",
+      "real_p2": "29",
+      "real_p3": "66",
+      "all_picks": [
+        "87",
+        "96",
+        "77",
+        "05",
+        "26"
+      ],
+      "alt_hit": false,
+      "alt_hit_num": "",
+      "alt_hit_rank": null,
+      "verified_at": "2026-12-03T20:01:48.697827"
     },
     {
       "id": "p_20261203_160147",
@@ -16000,6 +16016,31 @@
           "22",
           "77",
           "45"
+        ]
+      }
+    },
+    {
+      "id": "p_20261203_200152",
+      "date": "2026-12-03",
+      "lottery": "Nacional Noche",
+      "p1": "94",
+      "p2": "75",
+      "p3": "11",
+      "method": "Sistema",
+      "status": "pending",
+      "score": 51.46,
+      "snapshot": {
+        "total_draws": 2045,
+        "recent_draws": 45,
+        "chi2_significant": false,
+        "mi_level": "Baja",
+        "markov_confidence": 49,
+        "top5": [
+          "94",
+          "75",
+          "11",
+          "25",
+          "39"
         ]
       }
     }

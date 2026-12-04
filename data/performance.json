@@ -27,20 +27,20 @@
       "total_won": 0.0
     },
     "Nacional Noche": {
-      "total_picks": 203,
-      "verified_picks": 183,
+      "total_picks": 204,
+      "verified_picks": 184,
       "hits": 2,
-      "alt_hits": 2,
-      "total_hits": 4,
-      "hit_rate": 13.3,
+      "alt_hits": 3,
+      "total_hits": 5,
+      "hit_rate": 16.7,
       "main_hit_rate": 6.7,
-      "alt_hit_rate": 6.7,
-      "streak": -20,
+      "alt_hit_rate": 10.0,
+      "streak": -21,
       "roi": 0.0,
       "total_invested": 0.0,
       "total_won": 0.0
     }
   },
   "log": [],
-  "last_updated": "2026-12-04T16:04:23.251374"
+  "last_updated": "2026-12-04T20:04:04.241868"
 }

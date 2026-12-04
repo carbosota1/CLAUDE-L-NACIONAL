@@ -16002,7 +16002,7 @@
       "p2": "85",
       "p3": "22",
       "method": "Sistema",
-      "status": "pending",
+      "status": "verified",
       "score": 52.7,
       "snapshot": {
         "total_draws": 2077,
@@ -16017,7 +16017,23 @@
           "77",
           "45"
         ]
-      }
+      },
+      "result": "miss",
+      "payout": 0.0,
+      "real_p1": "02",
+      "real_p2": "64",
+      "real_p3": "90",
+      "all_picks": [
+        "97",
+        "85",
+        "22",
+        "77",
+        "45"
+      ],
+      "alt_hit": false,
+      "alt_hit_num": "",
+      "alt_hit_rank": null,
+      "verified_at": "2026-12-04T16:04:22.069735"
     },
     {
       "id": "p_20261203_200152",
@@ -16041,6 +16057,31 @@
           "11",
           "25",
           "39"
+        ]
+      }
+    },
+    {
+      "id": "p_20261204_160426",
+      "date": "2026-12-04",
+      "lottery": "Gana Más",
+      "p1": "96",
+      "p2": "73",
+      "p3": "86",
+      "method": "Sistema",
+      "status": "pending",
+      "score": 62.6,
+      "snapshot": {
+        "total_draws": 2078,
+        "recent_draws": 45,
+        "chi2_significant": false,
+        "mi_level": "Baja",
+        "markov_confidence": 32,
+        "top5": [
+          "96",
+          "73",
+          "86",
+          "57",
+          "02"
         ]
       }
     }

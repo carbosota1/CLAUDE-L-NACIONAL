@@ -17519,6 +17519,31 @@
           "50"
         ]
       }
+    },
+    {
+      "id": "p_20261226_160126",
+      "date": "2026-12-26",
+      "lottery": "Gana Más",
+      "p1": "20",
+      "p2": "94",
+      "p3": "85",
+      "method": "Sistema",
+      "status": "pending",
+      "score": 52.98,
+      "snapshot": {
+        "total_draws": 2098,
+        "recent_draws": 45,
+        "chi2_significant": false,
+        "mi_level": "Baja",
+        "markov_confidence": 38,
+        "top5": [
+          "20",
+          "94",
+          "85",
+          "76",
+          "30"
+        ]
+      }
     }
   ]
 }

@@ -17544,6 +17544,31 @@
           "30"
         ]
       }
+    },
+    {
+      "id": "p_20261226_200135",
+      "date": "2026-12-26",
+      "lottery": "Nacional Noche",
+      "p1": "37",
+      "p2": "73",
+      "p3": "25",
+      "method": "Sistema",
+      "status": "pending",
+      "score": 57.69,
+      "snapshot": {
+        "total_draws": 2066,
+        "recent_draws": 45,
+        "chi2_significant": false,
+        "mi_level": "Baja",
+        "markov_confidence": 48,
+        "top5": [
+          "37",
+          "73",
+          "25",
+          "87",
+          "50"
+        ]
+      }
     }
   ]
 }

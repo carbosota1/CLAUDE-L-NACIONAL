@@ -13,15 +13,15 @@
   "by_method": {},
   "by_lottery": {
     "Gana Más": {
-      "total_picks": 227,
-      "verified_picks": 218,
+      "total_picks": 228,
+      "verified_picks": 219,
       "hits": 0,
       "alt_hits": 1,
       "total_hits": 1,
       "hit_rate": 3.3,
       "main_hit_rate": 0.0,
       "alt_hit_rate": 3.3,
-      "streak": -33,
+      "streak": -34,
       "roi": 0.0,
       "total_invested": 0.0,
       "total_won": 0.0
@@ -42,5 +42,5 @@
     }
   },
   "log": [],
-  "last_updated": "2026-12-28T20:02:32.403143"
+  "last_updated": "2026-12-29T16:02:41.758898"
 }

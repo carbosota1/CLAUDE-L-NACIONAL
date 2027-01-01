@@ -17979,6 +17979,31 @@
           "87"
         ]
       }
+    },
+    {
+      "id": "p_20270101_160204",
+      "date": "2027-01-01",
+      "lottery": "Gana Más",
+      "p1": "16",
+      "p2": "07",
+      "p3": "38",
+      "method": "Sistema",
+      "status": "pending",
+      "score": 61.93,
+      "snapshot": {
+        "total_draws": 2103,
+        "recent_draws": 45,
+        "chi2_significant": false,
+        "mi_level": "Baja",
+        "markov_confidence": 47,
+        "top5": [
+          "16",
+          "07",
+          "38",
+          "46",
+          "81"
+        ]
+      }
     }
   ]
 }

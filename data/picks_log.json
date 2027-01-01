@@ -18004,6 +18004,31 @@
           "81"
         ]
       }
+    },
+    {
+      "id": "p_20270101_200207",
+      "date": "2027-01-01",
+      "lottery": "Nacional Noche",
+      "p1": "11",
+      "p2": "63",
+      "p3": "22",
+      "method": "Sistema",
+      "status": "pending",
+      "score": 73.33,
+      "snapshot": {
+        "total_draws": 2071,
+        "recent_draws": 45,
+        "chi2_significant": false,
+        "mi_level": "Baja",
+        "markov_confidence": 49,
+        "top5": [
+          "11",
+          "63",
+          "22",
+          "50",
+          "87"
+        ]
+      }
     }
   ]
 }
